@@ -1,0 +1,48 @@
+services:
+  # API — FastAPI + SQLAlchemy + PostGIS
+  - type: web
+    name: pharmacy-nour-api
+    runtime: python
+    plan: free
+    region: oregon
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m app.seed && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      # Render's default Python is 3.14; psycopg2-binary 2.9.10 and pillow 11.1.0
+      # have no cp314 wheels, so pin the interpreter the app was built on.
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      # Internal connection string (postgresql://user:pass@host/db); SQLAlchemy
+      # picks psycopg2 for it, which is what requirements.txt installs.
+      - key: DATABASE_URL
+        fromDatabase:
+          name: pharmacy-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://pharmacy-nour-web.onrender.com
+
+  # Web — Next.js frontend
+  - type: web
+    name: pharmacy-nour-web
+    runtime: node
+    plan: free
+    region: oregon
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    # the repo's package.json hardcodes "next start -p 3000"; Render assigns $PORT
+    startCommand: npx next start -p $PORT
+    envVars:
+      # baked into the client bundle at build time
+      - key: NEXT_PUBLIC_API_BASE
+        value: https://pharmacy-nour-api.onrender.com
+
+databases:
+  - name: pharmacy-db
+    databaseName: pharmacy
+    plan: free
+    region: oregon
+    postgresMajorVersion: "15"

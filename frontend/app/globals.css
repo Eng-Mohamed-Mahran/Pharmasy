@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/cairo-400-arabic.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;
+}
+@font-face {
+  font-family: "Cairo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/cairo-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC;
+}
+
+:root { color-scheme: light; }
+
+html { direction: rtl; }
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  background-image: radial-gradient(1200px 500px at 100% -10%, #e6f5f2 0%, transparent 60%);
+}
+
+.card { @apply bg-white border border-slate-200 rounded-2xl shadow-card min-w-0; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-teal-600 px-4 py-2 text-white font-semibold text-sm hover:bg-teal-700 disabled:opacity-50 disabled:cursor-not-allowed transition; }
+.btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-slate-800 font-semibold text-sm hover:bg-teal-50 transition; }
+.btn-sm { @apply px-3 py-1.5 text-xs rounded-lg; }
+.input { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-teal-100 focus:border-teal-500; }
+.label { @apply block text-xs font-semibold text-slate-600 mb-1; }
+.th { @apply text-right text-[11px] font-semibold uppercase tracking-wide text-slate-500 bg-slate-50 px-3 py-2 border-b border-slate-200; }
+.td { @apply px-3 py-2 border-b border-slate-100 text-sm align-middle; }
+.mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; letter-spacing: .01em; }

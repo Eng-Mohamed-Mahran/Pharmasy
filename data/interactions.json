@@ -1,0 +1,383 @@
+{
+ "meta": {
+  "source": "openFDA drug labels (drug_interactions)"
+ },
+ "pairs": [
+  {
+   "a": "alprazolam",
+   "b": "carbamazepine",
+   "severity": "minor",
+   "text_en": "Examples Carbamazepine, phenytoin Ritonavir Clinical implication Interactions involving ritonavir and alprazolam are complex and time dependent.",
+   "source": "openFDA drug label, drug_interactions section (Alprazolam)",
+   "source_label_id": "2ad46bf8-1d4d-2bc8-e063-6294a90a9ef0"
+  },
+  {
+   "a": "alprazolam",
+   "b": "clarithromycin",
+   "severity": "moderate",
+   "text_en": "Examples Ketoconazole, itraconazole, clarithromycin Moderate or Weak Inhibitors of CYP3A Clinical implication Concomitant use of alprazolam with CYP3A inhibitors may increase the concentrations of alprazolam, resulting in increased risk of adverse reactions of alprazolam [see Clinical Pharmacology  ].",
+   "source": "openFDA drug label, drug_interactions section (Alprazolam)",
+   "source_label_id": "2ad46bf8-1d4d-2bc8-e063-6294a90a9ef0"
+  },
+  {
+   "a": "alprazolam",
+   "b": "fluoxetine",
+   "severity": "minor",
+   "text_en": "Coadministration of alprazolam and fluoxetine has resulted in increased alprazolam plasma concentrations and in further psychomotor performance decrement due to increased alprazolam levels.",
+   "source": "openFDA drug label, drug_interactions section (Fluoxetine)",
+   "source_label_id": "b9d5a8f5-39f1-425d-93fa-8adf95867fdb"
+  },
+  {
+   "a": "amitriptyline",
+   "b": "levothyroxine",
+   "severity": "moderate",
+   "text_en": "Antidepressant Therapy Concurrent use of tricyclic (e.g., amitriptyline) or tetracyclic (e.g., maprotiline) antidepressants and levothyroxine sodium may increase the therapeutic and toxic effects of both drugs, possibly due to increased receptor sensitivity to catecholamines.",
+   "source": "openFDA drug label, drug_interactions section (Levothyroxine sodium)",
+   "source_label_id": "f059a576-bb4b-441d-917e-4338bc3df403"
+  },
+  {
+   "a": "amitriptyline",
+   "b": "valproate",
+   "severity": "moderate",
+   "text_en": "diazepam, ethosuximide, lamotrigine, phenytoin) by inhibiting their metabolism or protein binding displacement  • Patients stabilized on rufinamide should begin valproate therapy at a low dose, and titrate to clinically effective dose  • Dosage adjustment of amitriptyline/nortriptyline, propofol, warfarin, and zidovudine may be necessary if used concomitantly with valproate  • Topiramate: Hyperammonemia and encephalopathy ( 5.9 , 7.3 ) 7.1 Effects of Co-Administered Drugs on Valproate Clearance Drugs that affect the level of expression of hepatic enzymes, particularly those that elevate levels",
+   "source": "openFDA drug label, drug_interactions section (Valproate Sodium)",
+   "source_label_id": "f09a2148-edd9-4918-8359-7554ed263d3a"
+  },
+  {
+   "a": "aspirin",
+   "b": "celecoxib",
+   "severity": "moderate",
+   "text_en": "Intervention: Monitor patients with concomitant use of celecoxib with anticoagulants (e.g., warfarin), antiplatelet drugs (e.g., aspirin), SSRIs, and SNRIs for signs of bleeding [see Warnings and Precautions  ].",
+   "source": "openFDA drug label, drug_interactions section (CELECOXIB)",
+   "source_label_id": "2bbd635f-76fa-4feb-9d3d-f84505d0e381"
+  },
+  {
+   "a": "aspirin",
+   "b": "escitalopram",
+   "severity": "severe",
+   "text_en": "If serotonin syndrome occurs, consider discontinuation of escitalopram and/or concomitant serotonergic drugs [ see Warnings and Precautions ] Drugs That Interfere With Hemostasis (NSAIDs, Aspirin, Warfarin, etc.) Clinical Impact: Concomitant use of escitalopram and an antiplatelet or anticoagulant may potentiate the risk of bleeding.",
+   "source": "openFDA drug label, drug_interactions section (Escitalopram Oral Solution)",
+   "source_label_id": "2f987c95-695b-d900-e063-6294a90a0cf8"
+  },
+  {
+   "a": "aspirin",
+   "b": "fluoxetine",
+   "severity": "severe",
+   "text_en": "NSAIDs, Aspirin, Warfarin): May potentiate the risk of bleeding  Drugs Tightly Bound to Plasma Proteins: May cause a shift in plasma concentrations ( 7.6 , 7.7 ) Olanzapine: When used in combination with fluoxetine, also refer to the Drug Interactions section of the package insert for Symbyax  Drugs that Prolong the QT Interval: Do not use fluoxetine with thioridazine or pimozide.",
+   "source": "openFDA drug label, drug_interactions section (Fluoxetine)",
+   "source_label_id": "b9d5a8f5-39f1-425d-93fa-8adf95867fdb"
+  },
+  {
+   "a": "aspirin",
+   "b": "meloxicam",
+   "severity": "moderate",
+   "text_en": "Intervention: Monitor patients with concomitant use of meloxicam with anticoagulants (e.g., warfarin), antiplatelet agents (e.g., aspirin), selective serotonin reuptake inhibitors (SSRIs), and serotonin norepinephrine reuptake inhibitors (SNRIs) for signs of bleeding [see Warnings and Precautions ].",
+   "source": "openFDA drug label, drug_interactions section (Meloxicam)",
+   "source_label_id": "ea7f4d30-9a36-44fa-bc78-f8e64ae91651"
+  },
+  {
+   "a": "aspirin",
+   "b": "piroxicam",
+   "severity": "moderate",
+   "text_en": "Intervention: Monitor patients with concomitant use of piroxicam capsules with anticoagulants (e.g., warfarin), antiplatelet drugs (e.g., aspirin), SSRIs, and SNRIs for signs of bleeding [see Warnings and Precautions  ] .",
+   "source": "openFDA drug label, drug_interactions section (Piroxicam)",
+   "source_label_id": "6f20b123-a8c9-4db4-bfe4-a8a93da26e68"
+  },
+  {
+   "a": "aspirin",
+   "b": "valproate",
+   "severity": "moderate",
+   "text_en": "Therefore increased monitoring of valproate and concomitant drug concentrations and dosage adjustment are indicated whenever enzyme-inducing or inhibiting drugs are introduced or withdrawn  • Aspirin, carbapenem antibiotics, estrogen-containing hormonal contraceptives: Monitoring of valproate concentrations is recommended  • Co-administration of valproate can affect the pharmacokinetics of other drugs (e.g.",
+   "source": "openFDA drug label, drug_interactions section (Valproate Sodium)",
+   "source_label_id": "f09a2148-edd9-4918-8359-7554ed263d3a"
+  },
+  {
+   "a": "azithromycin",
+   "b": "warfarin",
+   "severity": "moderate",
+   "text_en": "() • Warfarin: Use with azithromycin may increase coagulation times;",
+   "source": "openFDA drug label, drug_interactions section (Azithromycin)",
+   "source_label_id": "6efa1622-de6a-4eee-b5bb-6a8149bbe1c1"
+  },
+  {
+   "a": "captopril",
+   "b": "hydrochlorothiazide",
+   "severity": "minor",
+   "text_en": "Gold : Nitritoid reactions (symptoms include facial flushing, nausea, vomiting and hypotension) have been reported rarely in patients on therapy with injectable gold (sodium aurothiomalate) and concomitant ACE inhibitor therapy including captopril and hydrochlorothiazide tablets.",
+   "source": "openFDA drug label, drug_interactions section (CAPTOPRIL AND HYDROCHLOROTHIAZIDE)",
+   "source_label_id": "0ea90fd4-0da6-4ad2-ab83-6cfbe0ae515e"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "ciprofloxacin",
+   "severity": "minor",
+   "text_en": "Drugs that have been shown, or would be expected, to increase plasma carbamazepine levels include aprepitant, cimetidine, ciprofloxacin, danazol, diltiazem, macrolides (e.g., erythromycin, clarithromycin), fluoxetine, fluvoxamine, trazodone, omeprazole, oxybutynin, isoniazid, niacinamide (nicotinamide), azoles (e.g., ketaconazole, itraconazole, fluconazole, voriconazole), acetazolamide, verapamil, ticlopidine, grapefruit juice, and protease inhibitors.",
+   "source": "openFDA drug label, drug_interactions section (Carbamazepine)",
+   "source_label_id": "a420fd55-7029-4cc4-b63e-12fdcb76e6fe"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "clarithromycin",
+   "severity": "minor",
+   "text_en": "Drugs that have been shown, or would be expected, to increase plasma carbamazepine levels include aprepitant, cimetidine, ciprofloxacin, danazol, diltiazem, macrolides (e.g., erythromycin, clarithromycin), fluoxetine, fluvoxamine, trazodone, omeprazole, oxybutynin, isoniazid, niacinamide (nicotinamide), azoles (e.g., ketaconazole, itraconazole, fluconazole, voriconazole), acetazolamide, verapamil, ticlopidine, grapefruit juice, and protease inhibitors.",
+   "source": "openFDA drug label, drug_interactions section (Carbamazepine)",
+   "source_label_id": "a420fd55-7029-4cc4-b63e-12fdcb76e6fe"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "clonazepam",
+   "severity": "minor",
+   "text_en": "Cytochrome P450 inducers, such as phenytoin, carbamazepine, lamotrigine, and phenobarbital induce clonazepam metabolism, causing an approximately 38% decrease in plasma clonazepam levels.",
+   "source": "openFDA drug label, drug_interactions section (Clonazepam)",
+   "source_label_id": "4d2345d3-593a-fb2f-e063-6394a90a713f"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "escitalopram",
+   "severity": "minor",
+   "text_en": "Intervention: Although trough citalopram plasma levels were unaffected, given the enzyme-inducing properties of carbamazepine, the possibility that carbamazepine might increase the clearance of escitalopram should be considered if the two drugs are coadministered.",
+   "source": "openFDA drug label, drug_interactions section (Escitalopram Oral Solution)",
+   "source_label_id": "2f987c95-695b-d900-e063-6294a90a0cf8"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "fluoxetine",
+   "severity": "minor",
+   "text_en": "Drugs that have been shown, or would be expected, to increase plasma carbamazepine levels include aprepitant, cimetidine, ciprofloxacin, danazol, diltiazem, macrolides (e.g., erythromycin, clarithromycin), fluoxetine, fluvoxamine, trazodone, omeprazole, oxybutynin, isoniazid, niacinamide (nicotinamide), azoles (e.g., ketaconazole, itraconazole, fluconazole, voriconazole), acetazolamide, verapamil, ticlopidine, grapefruit juice, and protease inhibitors.",
+   "source": "openFDA drug label, drug_interactions section (Carbamazepine)",
+   "source_label_id": "a420fd55-7029-4cc4-b63e-12fdcb76e6fe"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "ibuprofen",
+   "severity": "moderate",
+   "text_en": "Concomitant use of carbamazepine with olanzapine, dantrolene, or ibuprofen may increase plasma carbamazepine levels.",
+   "source": "openFDA drug label, drug_interactions section (Carbamazepine)",
+   "source_label_id": "a420fd55-7029-4cc4-b63e-12fdcb76e6fe"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "levothyroxine",
+   "severity": "minor",
+   "text_en": "Phenytoin and carbamazepine reduce serum protein binding of levothyroxine, and total and free T4 may be reduced by 20% to 40%, but most patients have normal serum TSH levels and are clinically euthyroid.",
+   "source": "openFDA drug label, drug_interactions section (Levothyroxine sodium)",
+   "source_label_id": "f059a576-bb4b-441d-917e-4338bc3df403"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "ondansetron",
+   "severity": "minor",
+   "text_en": "In patients treated with potent inducers of CYP3A4 (i.e., phenytoin, carbamazepine, and rifampin), the clearance of ondansetron was significantly increased and ondansetron blood concentrations were decreased.",
+   "source": "openFDA drug label, drug_interactions section (ondansetron hydrochloride)",
+   "source_label_id": "cb0b89ea-904e-424e-9213-80fc4d073fe3"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "paracetamol",
+   "severity": "moderate",
+   "text_en": "In addition, carbamazepine causes, or would be expected to cause, decreased levels of the following drugs, for which monitoring of concentrations or dosage adjustment may be necessary: acetaminophen, albendazole, alprazolam, aprepitant, buprenorphone, bupropion, citalopram, clonazepam, clozapine, corticosteroids (e.g., prednisolone, dexamethasone), cyclosporine, dicumarol, dihydropyridine calcium channel blockers (e.g., felodipine), doxycycline, ethosuximide, everolimus, haloperidol, imatinib, itraconazole, lamotrigine, levothyroxine, methadone, methsuximide, mianserin, midazolam, olanzapine, ",
+   "source": "openFDA drug label, drug_interactions section (Carbamazepine)",
+   "source_label_id": "a420fd55-7029-4cc4-b63e-12fdcb76e6fe"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "quetiapine",
+   "severity": "moderate",
+   "text_en": "Accordingly, the dosage of carbamazepine should be adjusted and/or the plasma levels monitored when used concomitantly with loxapine, quetiapine, valproic acid, or brivaracetam.",
+   "source": "openFDA drug label, drug_interactions section (Carbamazepine)",
+   "source_label_id": "a420fd55-7029-4cc4-b63e-12fdcb76e6fe"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "tramadol",
+   "severity": "minor",
+   "text_en": "Patients taking carbamazepine, a CYP3A4 inducer, may have a significantly reduced analgesic effect of tramadol.",
+   "source": "openFDA drug label, drug_interactions section (TRAMADOL HYDROCHLORIDE)",
+   "source_label_id": "a994e116-d201-47f9-baaf-dd76a84eba7e"
+  },
+  {
+   "a": "carbamazepine",
+   "b": "valproate",
+   "severity": "moderate",
+   "text_en": "Accordingly, the dosage of carbamazepine should be adjusted and/or the plasma levels monitored when used concomitantly with loxapine, quetiapine, valproic acid, or brivaracetam.",
+   "source": "openFDA drug label, drug_interactions section (Carbamazepine)",
+   "source_label_id": "a420fd55-7029-4cc4-b63e-12fdcb76e6fe"
+  },
+  {
+   "a": "celecoxib",
+   "b": "warfarin",
+   "severity": "moderate",
+   "text_en": "Table 3: Clinically Significant Drug Interactions with Celecoxib Drugs That Interfere with Hemostasis Clinical Impact: Celecoxib and anticoagulants such as warfarin have a synergistic effect on bleeding.",
+   "source": "openFDA drug label, drug_interactions section (CELECOXIB)",
+   "source_label_id": "2bbd635f-76fa-4feb-9d3d-f84505d0e381"
+  },
+  {
+   "a": "clarithromycin",
+   "b": "prednisolone",
+   "severity": "moderate",
+   "text_en": "John’s Wort Use With Caution There have been spontaneous or published reports of CYP3A based interactions of clarithromycin with alfentanil, methylprednisolone, cilostazol, bromocriptine, vinblastine, phenobarbital, and St.",
+   "source": "openFDA drug label, drug_interactions section (Clarithromycin)",
+   "source_label_id": "5fdeb8a8-4611-78ed-e063-6294a90a2b53"
+  },
+  {
+   "a": "clarithromycin",
+   "b": "quetiapine",
+   "severity": "severe",
+   "text_en": "Colchicine (in patients with normal renal and hepatic function) Use With Caution Antipsychotics: Pimozide Contraindicated Pimozide: [See Contraindications ] Quetiapine Lurasidone Quetiapine: Quetiapine is a substrate for CYP3A4, which is inhibited by clarithromycin.",
+   "source": "openFDA drug label, drug_interactions section (Clarithromycin)",
+   "source_label_id": "5fdeb8a8-4611-78ed-e063-6294a90a2b53"
+  },
+  {
+   "a": "clarithromycin",
+   "b": "valproate",
+   "severity": "moderate",
+   "text_en": "Other Drugs Metabolized by CYP450 Isoforms Other than CYP3A: Hexobarbital Phenytoin Valproate Use With Caution There have been postmarketing reports of interactions of clarithromycin with drugs not thought to be metabolized by CYP3A, including hexobarbital, phenytoin, and valproate.",
+   "source": "openFDA drug label, drug_interactions section (Clarithromycin)",
+   "source_label_id": "5fdeb8a8-4611-78ed-e063-6294a90a2b53"
+  },
+  {
+   "a": "clarithromycin",
+   "b": "warfarin",
+   "severity": "moderate",
+   "text_en": "Oral Anticoagulants: Warfarin Use With Caution Oral anticoagulants: Spontaneous reports in the postmarketing period suggest that concomitant administration of clarithromycin and oral anticoagulants may potentiate the effects of the oral anticoagulants.",
+   "source": "openFDA drug label, drug_interactions section (Clarithromycin)",
+   "source_label_id": "5fdeb8a8-4611-78ed-e063-6294a90a2b53"
+  },
+  {
+   "a": "clonazepam",
+   "b": "fluoxetine",
+   "severity": "minor",
+   "text_en": "The selective serotonin reuptake inhibitors sertraline (weak CYP3A4 inducer) and fluoxetine (CYP2D6 inhibitor), and the anti-epileptic drug felbamate (CYP2C19 inhibitor and CYP3A4 inducer) do not affect the pharmacokinetics of clonazepam.",
+   "source": "openFDA drug label, drug_interactions section (Clonazepam)",
+   "source_label_id": "4d2345d3-593a-fb2f-e063-6394a90a713f"
+  },
+  {
+   "a": "clonazepam",
+   "b": "valproate",
+   "severity": "moderate",
+   "text_en": "Clonazepam The concomitant use of valproate and clonazepam may induce absence status in patients with a history of absence type seizures.",
+   "source": "openFDA drug label, drug_interactions section (Valproate Sodium)",
+   "source_label_id": "f09a2148-edd9-4918-8359-7554ed263d3a"
+  },
+  {
+   "a": "clopidogrel",
+   "b": "esomeprazole",
+   "severity": "severe",
+   "text_en": "Omeprazole or Esomeprazole Avoid concomitant use of clopidogrel with omeprazole or esomeprazole.",
+   "source": "openFDA drug label, drug_interactions section (Clopidogrel)",
+   "source_label_id": "ff58c1f3-4875-4d10-aca7-c622af163cef"
+  },
+  {
+   "a": "clopidogrel",
+   "b": "pantoprazole",
+   "severity": "moderate",
+   "text_en": "Dexlansoprazole, lansoprazole, and pantoprazole had less effect on the antiplatelet activity of clopidogrel than did omeprazole or esomeprazole [see Warnings and Precautions  and Clinical Pharmacology  ].",
+   "source": "openFDA drug label, drug_interactions section (Clopidogrel)",
+   "source_label_id": "ff58c1f3-4875-4d10-aca7-c622af163cef"
+  },
+  {
+   "a": "escitalopram",
+   "b": "warfarin",
+   "severity": "severe",
+   "text_en": "If serotonin syndrome occurs, consider discontinuation of escitalopram and/or concomitant serotonergic drugs [ see Warnings and Precautions ] Drugs That Interfere With Hemostasis (NSAIDs, Aspirin, Warfarin, etc.) Clinical Impact: Concomitant use of escitalopram and an antiplatelet or anticoagulant may potentiate the risk of bleeding.",
+   "source": "openFDA drug label, drug_interactions section (Escitalopram Oral Solution)",
+   "source_label_id": "2f987c95-695b-d900-e063-6294a90a0cf8"
+  },
+  {
+   "a": "fluoxetine",
+   "b": "metoprolol",
+   "severity": "minor",
+   "text_en": "CYP2D6 Inhibitors Drugs that are strong inhibitors of CYP2D6 such as quinidine, fluoxetine, paroxetine, and propafenone were shown to double metoprolol concentrations.",
+   "source": "openFDA drug label, drug_interactions section (METOPROLOL TARTRATE)",
+   "source_label_id": "806d7d73-8e7c-4cb1-91c6-f0f9aa61e51a"
+  },
+  {
+   "a": "fluoxetine",
+   "b": "tramadol",
+   "severity": "minor",
+   "text_en": "Examples Quinidine, fluoxetine, paroxetine and bupropion Inhibitors of CYP3A4 Clinical Impact: The concomitant use of tramadol hydrochloride extended-release tablets and CYP3A4 inhibitors can increase the plasma concentration of tramadol and may result in a greater amount of metabolism via CYP2D6 and greater levels of M1.",
+   "source": "openFDA drug label, drug_interactions section (TRAMADOL HYDROCHLORIDE)",
+   "source_label_id": "a994e116-d201-47f9-baaf-dd76a84eba7e"
+  },
+  {
+   "a": "fluoxetine",
+   "b": "warfarin",
+   "severity": "severe",
+   "text_en": "NSAIDs, Aspirin, Warfarin): May potentiate the risk of bleeding  Drugs Tightly Bound to Plasma Proteins: May cause a shift in plasma concentrations ( 7.6 , 7.7 ) Olanzapine: When used in combination with fluoxetine, also refer to the Drug Interactions section of the package insert for Symbyax  Drugs that Prolong the QT Interval: Do not use fluoxetine with thioridazine or pimozide.",
+   "source": "openFDA drug label, drug_interactions section (Fluoxetine)",
+   "source_label_id": "b9d5a8f5-39f1-425d-93fa-8adf95867fdb"
+  },
+  {
+   "a": "furosemide",
+   "b": "levothyroxine",
+   "severity": "minor",
+   "text_en": "High doses (> 80 mg) of furosemide may inhibit the binding of thyroid hormones to carrier proteins and result in transient increase in free thyroid hormones, followed by an overall decrease in total thyroid hormone levels.",
+   "source": "openFDA drug label, drug_interactions section (Furosemide)",
+   "source_label_id": "620c9a96-bc8b-4966-ab6d-3a77ecb29747"
+  },
+  {
+   "a": "gabapentin",
+   "b": "valproate",
+   "severity": "minor",
+   "text_en": "Valproic Acid The mean steady-state trough serum valproic acid concentrations prior to and during concomitant gabapentin administration (400 mg three times a day;",
+   "source": "openFDA drug label, drug_interactions section (Gabapentin)",
+   "source_label_id": "6a6e1a33-d95c-4ab1-a9f9-1dada8330ca9"
+  },
+  {
+   "a": "levofloxacin",
+   "b": "warfarin",
+   "severity": "minor",
+   "text_en": "Warfarin No significant effect of levofloxacin on the peak plasma concentrations, AUC, and other disposition parameters for R- and S- warfarin was detected in a clinical study involving healthy volunteers.",
+   "source": "openFDA drug label, drug_interactions section (Levofloxacin)",
+   "source_label_id": "2f8911a1-ac9b-6c6c-e063-6394a90a7ac5"
+  },
+  {
+   "a": "meloxicam",
+   "b": "warfarin",
+   "severity": "moderate",
+   "text_en": "Intervention: Monitor patients with concomitant use of meloxicam with anticoagulants (e.g., warfarin), antiplatelet agents (e.g., aspirin), selective serotonin reuptake inhibitors (SSRIs), and serotonin norepinephrine reuptake inhibitors (SNRIs) for signs of bleeding [see Warnings and Precautions ].",
+   "source": "openFDA drug label, drug_interactions section (Meloxicam)",
+   "source_label_id": "ea7f4d30-9a36-44fa-bc78-f8e64ae91651"
+  },
+  {
+   "a": "metronidazole",
+   "b": "warfarin",
+   "severity": "minor",
+   "text_en": "Warfarin and other Oral Anticoagulants Metronidazole has been reported to potentiate the anticoagulant effect of warfarin and other oral coumarin anticoagulants, resulting in a prolongation of prothrombin time.",
+   "source": "openFDA drug label, drug_interactions section (Metronidazole)",
+   "source_label_id": "29651ae0-6297-4821-9b15-9d7753e1a3b8"
+  },
+  {
+   "a": "ondansetron",
+   "b": "tramadol",
+   "severity": "moderate",
+   "text_en": "Monitor patients to ensure adequate pain control when ondansetron is administered with tramadol.",
+   "source": "openFDA drug label, drug_interactions section (ondansetron hydrochloride)",
+   "source_label_id": "cb0b89ea-904e-424e-9213-80fc4d073fe3"
+  },
+  {
+   "a": "pantoprazole",
+   "b": "warfarin",
+   "severity": "minor",
+   "text_en": "Warfarin Clinical Impact: Increased INR and prothrombin time in patients receiving PPIs, including pantoprazole sodium, and warfarin concomitantly.",
+   "source": "openFDA drug label, drug_interactions section (Pantoprazole Sodium)",
+   "source_label_id": "48bbc577-3242-4da3-bca3-7a5f89105415"
+  },
+  {
+   "a": "piroxicam",
+   "b": "warfarin",
+   "severity": "moderate",
+   "text_en": "Table 1: Clinically Significant Drug Interactions with Piroxicam Drugs That Interfere with Hemostasis Clinical Impact: •Piroxicam and anticoagulants such as warfarin have a synergistic effect on bleeding.",
+   "source": "openFDA drug label, drug_interactions section (Piroxicam)",
+   "source_label_id": "6f20b123-a8c9-4db4-bfe4-a8a93da26e68"
+  },
+  {
+   "a": "valproate",
+   "b": "warfarin",
+   "severity": "moderate",
+   "text_en": "diazepam, ethosuximide, lamotrigine, phenytoin) by inhibiting their metabolism or protein binding displacement  • Patients stabilized on rufinamide should begin valproate therapy at a low dose, and titrate to clinically effective dose  • Dosage adjustment of amitriptyline/nortriptyline, propofol, warfarin, and zidovudine may be necessary if used concomitantly with valproate  • Topiramate: Hyperammonemia and encephalopathy ( 5.9 , 7.3 ) 7.1 Effects of Co-Administered Drugs on Valproate Clearance Drugs that affect the level of expression of hepatic enzymes, particularly those that elevate levels",
+   "source": "openFDA drug label, drug_interactions section (Valproate Sodium)",
+   "source_label_id": "f09a2148-edd9-4918-8359-7554ed263d3a"
+  }
+ ]
+}
